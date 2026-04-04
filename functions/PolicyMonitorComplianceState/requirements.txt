@@ -6,4 +6,4 @@ azure-functions
 azure-identity==1.16.1
 azure-mgmt-policyinsights==1.0.0
 azure-storage-queue==12.4.0
-requests==2.32.4
+requests==2.33.0
